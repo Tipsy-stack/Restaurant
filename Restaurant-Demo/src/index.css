@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme {
+    --color-over: #120a07;
+}
